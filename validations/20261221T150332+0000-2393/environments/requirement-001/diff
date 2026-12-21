@@ -1,0 +1,280 @@
+--- /tmp/rumiai-validation-evidence-20261221T150332+0000-2393/environments/requirement-001/before	2026-12-21 15:18:26.245957839 +0000
++++ /tmp/rumiai-validation-evidence-20261221T150332+0000-2393/environments/requirement-001/after	2026-12-21 15:21:06.231677768 +0000
+@@ -69,6 +69,7 @@
+ target/bin	directory	755				
+ target/bin/ai-linux-arm64	directory	755				
+ target/bin/ai-osarch	symlink	777			ai-linux-arm64	
++target/bin/ext	directory	700				
+ target/bin/ext-linux-arm64	directory	755				
+ target/bin/ext-linux-arm64/node	symlink	777			../../pkg/nodejs!linux-arm64/cmd/node	
+ target/bin/ext-linux-arm64/npm	symlink	777			../../pkg/nodejs!linux-arm64/cmd/npm	
+@@ -6478,8 +6479,14 @@
+ target/state/system/profile/main/sys	directory	755				
+ target/state/system/profile/main/sys/environment	directory	755				
+ target/state/system/profile/main/sys/environment/cache	directory	755				
+-target/state/system/profile/main/sys/environment/cache/env-linux-arm64	file	644	0	1797866230.02785		
++target/state/system/profile/main/sys/environment/cache/env	file	644	39	1797866350.7160103		
++target/state/system/profile/main/sys/environment/cache/env-linux-arm64	file	644	63	1797866350.7180104		
++target/state/system/profile/main/sys/environment/cache/env-linux-x86_64	file	644	63	1797866350.7170105		
++target/state/system/profile/main/sys/environment/cache/env-macos-arm64	file	644	63	1797866350.7200103		
++target/state/system/profile/main/sys/environment/cache/env-macos-x86_64	file	644	63	1797866350.7190104		
+ target/state/system/profile/main/sys/environment/cache/env-osarch	symlink	777			env-linux-arm64	
++target/state/system/profile/main/sys/environment/cache/env-windows-arm64	file	644	63	1797866350.7220101		
++target/state/system/profile/main/sys/environment/cache/env-windows-x86_64	file	644	63	1797866350.7210102		
+ target/state/system/profile/main/sys/pkg	directory	755				
+ target/state/system/profile/main/sys/pkg/cache	directory	700				
+ target/state/system/profile/main/sys/pkg/cache/catalog	directory	700				
+@@ -11106,6 +11113,8 @@
+ target/state/system/profile/main/sys/pkg/cache/catalog/v2/pkg/utm/macos-arm64/repository/versions	file	600	7	1797866230.544791		
+ target/state/system/profile/main/sys/pkg/conf	directory	755				
+ target/state/system/profile/main/sys/pkg/conf/catalog	file	644	56	1797866229.9757237		
++target/state/system/profile/main/sys/pkg/conf/provider	directory	700				
++target/state/system/profile/main/sys/pkg/conf/provider/default	directory	700				
+ target/state/system/profile/main/sys/pkg/tmp	directory	700				
+ target/state/system/profile/main/sys/shell	directory	755				
+ target/state/system/profile/main/sys/shell/conf	directory	755				
+@@ -11117,4 +11126,244 @@
+ target/state/system/profile/main/sys/shell/conf/zsh/.zprofile	file	644	301	1797866229.975853		
+ target/state/system/profile/main/sys/shell/conf/zsh/.zshenv	file	644	654	1797866229.9759283		
+ target/state/system/profile/main/sys/shell/conf/zsh/.zshrc	file	644	996	1797866229.9759283		
++target/state/user	directory	700				
++target/state/user/default	directory	700				
++target/state/user/default/pkg	directory	700				
++target/state/user/default/pkg/nodejs	directory	700				
++target/state/user/default/pkg/nodejs/home	directory	700				
++target/state/user/default/sys	directory	700				
++target/state/user/default/sys/mk	directory	700				
++target/state/user/default/sys/mk/cache	directory	700				
++target/state/user/default/sys/mk/cache/projects	directory	700				
++target/state/user/default/sys/mk/cache/projects/a85fcdf983dd88b1ee54de3622e2435cf9e67db774e207610d01714ed853cdf5	directory	700				
++target/state/user/default/sys/mk/cache/projects/a85fcdf983dd88b1ee54de3622e2435cf9e67db774e207610d01714ed853cdf5/operations	directory	700				
++target/state/user/default/sys/mk/cache/projects/a85fcdf983dd88b1ee54de3622e2435cf9e67db774e207610d01714ed853cdf5/operations/80a3df68e540126042ce0a4f70667d78a556fd6f19398efbbebb31aef87cd449.json	file	600	377	1797866349.4700665		
++target/state/user/default/sys/mk/cache/projects/f19b5ac1a2f059dbf6bff298a81a362b3b573e1e17707dbb77e2ae0af6e6199e	directory	700				
++target/state/user/default/sys/mk/cache/projects/f19b5ac1a2f059dbf6bff298a81a362b3b573e1e17707dbb77e2ae0af6e6199e/operations	directory	700				
++target/state/user/default/sys/mk/cache/projects/f19b5ac1a2f059dbf6bff298a81a362b3b573e1e17707dbb77e2ae0af6e6199e/operations/44575cf5b28512d75644bf54a517dcef304ff809fd511747621b4d64f19aac66.json	file	600	368	1797866359.0816736		
++target/state/user/default/sys/mk/cache/shared-artifacts	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/15e313435a63a3474abc2dbc819e1fd0c0e616ad8e2ab7dc4f09cf8ac529f0aa	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/15e313435a63a3474abc2dbc819e1fd0c0e616ad8e2ab7dc4f09cf8ac529f0aa/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/15e313435a63a3474abc2dbc819e1fd0c0e616ad8e2ab7dc4f09cf8ac529f0aa/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/15e313435a63a3474abc2dbc819e1fd0c0e616ad8e2ab7dc4f09cf8ac529f0aa/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/15e313435a63a3474abc2dbc819e1fd0c0e616ad8e2ab7dc4f09cf8ac529f0aa/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/15e313435a63a3474abc2dbc819e1fd0c0e616ad8e2ab7dc4f09cf8ac529f0aa/candidates/cd3d6d7489bb50645124161e72c5bdad1dca62fe963ec4d8edc4641a8354c01d	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/15e313435a63a3474abc2dbc819e1fd0c0e616ad8e2ab7dc4f09cf8ac529f0aa/candidates/cd3d6d7489bb50645124161e72c5bdad1dca62fe963ec4d8edc4641a8354c01d/manifest.json	file	600	502	1797866316.2021646		
++target/state/user/default/sys/mk/cache/shared-artifacts/15e313435a63a3474abc2dbc819e1fd0c0e616ad8e2ab7dc4f09cf8ac529f0aa/candidates/cd3d6d7489bb50645124161e72c5bdad1dca62fe963ec4d8edc4641a8354c01d/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/15e313435a63a3474abc2dbc819e1fd0c0e616ad8e2ab7dc4f09cf8ac529f0aa/candidates/cd3d6d7489bb50645124161e72c5bdad1dca62fe963ec4d8edc4641a8354c01d/payload/dc9c5edb8b2d479e697b4b0b8ab874f32b325138598ce9e7b759eb8292110622	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/15e313435a63a3474abc2dbc819e1fd0c0e616ad8e2ab7dc4f09cf8ac529f0aa/candidates/cd3d6d7489bb50645124161e72c5bdad1dca62fe963ec4d8edc4641a8354c01d/payload/dc9c5edb8b2d479e697b4b0b8ab874f32b325138598ce9e7b759eb8292110622/item.txt	file	600	4	1797866316.2021646		
++target/state/user/default/sys/mk/cache/shared-artifacts/15e313435a63a3474abc2dbc819e1fd0c0e616ad8e2ab7dc4f09cf8ac529f0aa/current	file	600	65	1797866316.2075124		
++target/state/user/default/sys/mk/cache/shared-artifacts/1994e58f58c601dcbff691e846477b823ed3b800a1a352f2840664dd5bff38da	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1994e58f58c601dcbff691e846477b823ed3b800a1a352f2840664dd5bff38da/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1994e58f58c601dcbff691e846477b823ed3b800a1a352f2840664dd5bff38da/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1994e58f58c601dcbff691e846477b823ed3b800a1a352f2840664dd5bff38da/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1994e58f58c601dcbff691e846477b823ed3b800a1a352f2840664dd5bff38da/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1994e58f58c601dcbff691e846477b823ed3b800a1a352f2840664dd5bff38da/candidates/c865aa8a3a0eac83a4429518374f745815ce28d0a26be8323e0488e87cb87f32	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1994e58f58c601dcbff691e846477b823ed3b800a1a352f2840664dd5bff38da/candidates/c865aa8a3a0eac83a4429518374f745815ce28d0a26be8323e0488e87cb87f32/manifest.json	file	600	394	1797866337.5807498		
++target/state/user/default/sys/mk/cache/shared-artifacts/1994e58f58c601dcbff691e846477b823ed3b800a1a352f2840664dd5bff38da/candidates/c865aa8a3a0eac83a4429518374f745815ce28d0a26be8323e0488e87cb87f32/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1994e58f58c601dcbff691e846477b823ed3b800a1a352f2840664dd5bff38da/candidates/c865aa8a3a0eac83a4429518374f745815ce28d0a26be8323e0488e87cb87f32/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	11	1797866337.5807498		
++target/state/user/default/sys/mk/cache/shared-artifacts/1994e58f58c601dcbff691e846477b823ed3b800a1a352f2840664dd5bff38da/current	file	600	65	1797866337.5855465		
++target/state/user/default/sys/mk/cache/shared-artifacts/1bc7849d7de35e27211004aa906e61a0bac2e69ca7ec3ffe4ac11325bb677cb6	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1bc7849d7de35e27211004aa906e61a0bac2e69ca7ec3ffe4ac11325bb677cb6/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1bc7849d7de35e27211004aa906e61a0bac2e69ca7ec3ffe4ac11325bb677cb6/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1bc7849d7de35e27211004aa906e61a0bac2e69ca7ec3ffe4ac11325bb677cb6/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1bc7849d7de35e27211004aa906e61a0bac2e69ca7ec3ffe4ac11325bb677cb6/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1bc7849d7de35e27211004aa906e61a0bac2e69ca7ec3ffe4ac11325bb677cb6/candidates/3f110fcea653a10a60323efcad245db155fc777dede4623aaf0be16f0539ad93	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1bc7849d7de35e27211004aa906e61a0bac2e69ca7ec3ffe4ac11325bb677cb6/candidates/3f110fcea653a10a60323efcad245db155fc777dede4623aaf0be16f0539ad93/manifest.json	file	600	369	1797866315.686167		
++target/state/user/default/sys/mk/cache/shared-artifacts/1bc7849d7de35e27211004aa906e61a0bac2e69ca7ec3ffe4ac11325bb677cb6/candidates/3f110fcea653a10a60323efcad245db155fc777dede4623aaf0be16f0539ad93/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1bc7849d7de35e27211004aa906e61a0bac2e69ca7ec3ffe4ac11325bb677cb6/candidates/3f110fcea653a10a60323efcad245db155fc777dede4623aaf0be16f0539ad93/payload/8082d8aa69408b1abb0b136be13cabe21dc23e2e01e5ffbbb33666d57f1176e0	file	600	5	1797866315.686167		
++target/state/user/default/sys/mk/cache/shared-artifacts/1bc7849d7de35e27211004aa906e61a0bac2e69ca7ec3ffe4ac11325bb677cb6/current	file	600	65	1797866315.6915355		
++target/state/user/default/sys/mk/cache/shared-artifacts/1c128ddf7ac273b29c668d42d9fa33fc011600bb1e84e65d7173a15d08506d74	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c128ddf7ac273b29c668d42d9fa33fc011600bb1e84e65d7173a15d08506d74/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c128ddf7ac273b29c668d42d9fa33fc011600bb1e84e65d7173a15d08506d74/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c128ddf7ac273b29c668d42d9fa33fc011600bb1e84e65d7173a15d08506d74/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c128ddf7ac273b29c668d42d9fa33fc011600bb1e84e65d7173a15d08506d74/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c128ddf7ac273b29c668d42d9fa33fc011600bb1e84e65d7173a15d08506d74/candidates/5e8ecc4493b95e376144adc1f10776c8c1436354361728722523eb03e0fe37f7	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c128ddf7ac273b29c668d42d9fa33fc011600bb1e84e65d7173a15d08506d74/candidates/5e8ecc4493b95e376144adc1f10776c8c1436354361728722523eb03e0fe37f7/manifest.json	file	600	369	1797866313.9140947		
++target/state/user/default/sys/mk/cache/shared-artifacts/1c128ddf7ac273b29c668d42d9fa33fc011600bb1e84e65d7173a15d08506d74/candidates/5e8ecc4493b95e376144adc1f10776c8c1436354361728722523eb03e0fe37f7/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c128ddf7ac273b29c668d42d9fa33fc011600bb1e84e65d7173a15d08506d74/candidates/5e8ecc4493b95e376144adc1f10776c8c1436354361728722523eb03e0fe37f7/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	6	1797866313.9140947		
++target/state/user/default/sys/mk/cache/shared-artifacts/1c128ddf7ac273b29c668d42d9fa33fc011600bb1e84e65d7173a15d08506d74/current	file	600	65	1797866313.9186037		
++target/state/user/default/sys/mk/cache/shared-artifacts/1c784b0b63617b42a1c04f583b328a96d4a3c42117c69edfdc08d9352998ae1e	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c784b0b63617b42a1c04f583b328a96d4a3c42117c69edfdc08d9352998ae1e/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c784b0b63617b42a1c04f583b328a96d4a3c42117c69edfdc08d9352998ae1e/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c784b0b63617b42a1c04f583b328a96d4a3c42117c69edfdc08d9352998ae1e/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c784b0b63617b42a1c04f583b328a96d4a3c42117c69edfdc08d9352998ae1e/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c784b0b63617b42a1c04f583b328a96d4a3c42117c69edfdc08d9352998ae1e/candidates/95737e89fe70d20b1fe3bdddefdb71e328a3723f447b8a5c2748a6b6701f73de	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c784b0b63617b42a1c04f583b328a96d4a3c42117c69edfdc08d9352998ae1e/candidates/95737e89fe70d20b1fe3bdddefdb71e328a3723f447b8a5c2748a6b6701f73de/manifest.json	file	600	372	1797866322.5573287		
++target/state/user/default/sys/mk/cache/shared-artifacts/1c784b0b63617b42a1c04f583b328a96d4a3c42117c69edfdc08d9352998ae1e/candidates/95737e89fe70d20b1fe3bdddefdb71e328a3723f447b8a5c2748a6b6701f73de/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/1c784b0b63617b42a1c04f583b328a96d4a3c42117c69edfdc08d9352998ae1e/candidates/95737e89fe70d20b1fe3bdddefdb71e328a3723f447b8a5c2748a6b6701f73de/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	6	1797866322.5573287		
++target/state/user/default/sys/mk/cache/shared-artifacts/1c784b0b63617b42a1c04f583b328a96d4a3c42117c69edfdc08d9352998ae1e/current	file	600	65	1797866322.5612004		
++target/state/user/default/sys/mk/cache/shared-artifacts/2e0f0238ba503b9cfc9b197f37257f24f13fa7d34014e35b0ee1c5da89e0fdbe	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/2e0f0238ba503b9cfc9b197f37257f24f13fa7d34014e35b0ee1c5da89e0fdbe/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/2e0f0238ba503b9cfc9b197f37257f24f13fa7d34014e35b0ee1c5da89e0fdbe/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/2e0f0238ba503b9cfc9b197f37257f24f13fa7d34014e35b0ee1c5da89e0fdbe/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/2e0f0238ba503b9cfc9b197f37257f24f13fa7d34014e35b0ee1c5da89e0fdbe/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/2e0f0238ba503b9cfc9b197f37257f24f13fa7d34014e35b0ee1c5da89e0fdbe/candidates/e99d515d9a4ba82c9b1febc58f03a506bcb143d3b1b1870ade82b561e011d59b	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/2e0f0238ba503b9cfc9b197f37257f24f13fa7d34014e35b0ee1c5da89e0fdbe/candidates/e99d515d9a4ba82c9b1febc58f03a506bcb143d3b1b1870ade82b561e011d59b/manifest.json	file	600	394	1797866338.1562254		
++target/state/user/default/sys/mk/cache/shared-artifacts/2e0f0238ba503b9cfc9b197f37257f24f13fa7d34014e35b0ee1c5da89e0fdbe/candidates/e99d515d9a4ba82c9b1febc58f03a506bcb143d3b1b1870ade82b561e011d59b/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/2e0f0238ba503b9cfc9b197f37257f24f13fa7d34014e35b0ee1c5da89e0fdbe/candidates/e99d515d9a4ba82c9b1febc58f03a506bcb143d3b1b1870ade82b561e011d59b/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	16	1797866338.1562254		
++target/state/user/default/sys/mk/cache/shared-artifacts/2e0f0238ba503b9cfc9b197f37257f24f13fa7d34014e35b0ee1c5da89e0fdbe/current	file	600	65	1797866338.1605217		
++target/state/user/default/sys/mk/cache/shared-artifacts/35f3a6a45b94815ffd43780ef0aeccf9824ad7472fd9a29195fa842c334e2a72	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/35f3a6a45b94815ffd43780ef0aeccf9824ad7472fd9a29195fa842c334e2a72/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/35f3a6a45b94815ffd43780ef0aeccf9824ad7472fd9a29195fa842c334e2a72/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/35f3a6a45b94815ffd43780ef0aeccf9824ad7472fd9a29195fa842c334e2a72/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/35f3a6a45b94815ffd43780ef0aeccf9824ad7472fd9a29195fa842c334e2a72/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/35f3a6a45b94815ffd43780ef0aeccf9824ad7472fd9a29195fa842c334e2a72/candidates/3da991be1fc455f71fc40ca686c4f4bdc0b592ddcd178e49464e0004630ece25	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/35f3a6a45b94815ffd43780ef0aeccf9824ad7472fd9a29195fa842c334e2a72/candidates/3da991be1fc455f71fc40ca686c4f4bdc0b592ddcd178e49464e0004630ece25/manifest.json	file	600	369	1797866313.4107757		
++target/state/user/default/sys/mk/cache/shared-artifacts/35f3a6a45b94815ffd43780ef0aeccf9824ad7472fd9a29195fa842c334e2a72/candidates/3da991be1fc455f71fc40ca686c4f4bdc0b592ddcd178e49464e0004630ece25/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/35f3a6a45b94815ffd43780ef0aeccf9824ad7472fd9a29195fa842c334e2a72/candidates/3da991be1fc455f71fc40ca686c4f4bdc0b592ddcd178e49464e0004630ece25/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	6	1797866313.4107757		
++target/state/user/default/sys/mk/cache/shared-artifacts/35f3a6a45b94815ffd43780ef0aeccf9824ad7472fd9a29195fa842c334e2a72/current	file	600	65	1797866313.415623		
++target/state/user/default/sys/mk/cache/shared-artifacts/43689a90a7016263cd7d1d5a648ba596261b0f39c6980ca14101c5f123f38ecb	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/43689a90a7016263cd7d1d5a648ba596261b0f39c6980ca14101c5f123f38ecb/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/43689a90a7016263cd7d1d5a648ba596261b0f39c6980ca14101c5f123f38ecb/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/43689a90a7016263cd7d1d5a648ba596261b0f39c6980ca14101c5f123f38ecb/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/43689a90a7016263cd7d1d5a648ba596261b0f39c6980ca14101c5f123f38ecb/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/43689a90a7016263cd7d1d5a648ba596261b0f39c6980ca14101c5f123f38ecb/candidates/6d646103b21b592d132cbcfba54b884dbfcd82ae7a34ce63a54d8c6a5467e76e	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/43689a90a7016263cd7d1d5a648ba596261b0f39c6980ca14101c5f123f38ecb/candidates/6d646103b21b592d132cbcfba54b884dbfcd82ae7a34ce63a54d8c6a5467e76e/manifest.json	file	600	369	1797866314.9502661		
++target/state/user/default/sys/mk/cache/shared-artifacts/43689a90a7016263cd7d1d5a648ba596261b0f39c6980ca14101c5f123f38ecb/candidates/6d646103b21b592d132cbcfba54b884dbfcd82ae7a34ce63a54d8c6a5467e76e/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/43689a90a7016263cd7d1d5a648ba596261b0f39c6980ca14101c5f123f38ecb/candidates/6d646103b21b592d132cbcfba54b884dbfcd82ae7a34ce63a54d8c6a5467e76e/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	5	1797866314.9502661		
++target/state/user/default/sys/mk/cache/shared-artifacts/43689a90a7016263cd7d1d5a648ba596261b0f39c6980ca14101c5f123f38ecb/current	file	600	65	1797866314.9545639		
++target/state/user/default/sys/mk/cache/shared-artifacts/57b89a04d9bb224b987fab276bac25e4ca792457002bbb99756e976d2a81a558	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/57b89a04d9bb224b987fab276bac25e4ca792457002bbb99756e976d2a81a558/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/57b89a04d9bb224b987fab276bac25e4ca792457002bbb99756e976d2a81a558/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/57b89a04d9bb224b987fab276bac25e4ca792457002bbb99756e976d2a81a558/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/57b89a04d9bb224b987fab276bac25e4ca792457002bbb99756e976d2a81a558/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/57b89a04d9bb224b987fab276bac25e4ca792457002bbb99756e976d2a81a558/candidates/60edf19207b9c01d54ecf9a6a62ebbcf2987b75c7ea5f33602da076ba3edcd3f	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/57b89a04d9bb224b987fab276bac25e4ca792457002bbb99756e976d2a81a558/candidates/60edf19207b9c01d54ecf9a6a62ebbcf2987b75c7ea5f33602da076ba3edcd3f/manifest.json	file	600	378	1797866322.795612		
++target/state/user/default/sys/mk/cache/shared-artifacts/57b89a04d9bb224b987fab276bac25e4ca792457002bbb99756e976d2a81a558/candidates/60edf19207b9c01d54ecf9a6a62ebbcf2987b75c7ea5f33602da076ba3edcd3f/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/57b89a04d9bb224b987fab276bac25e4ca792457002bbb99756e976d2a81a558/candidates/60edf19207b9c01d54ecf9a6a62ebbcf2987b75c7ea5f33602da076ba3edcd3f/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	6	1797866322.795612		
++target/state/user/default/sys/mk/cache/shared-artifacts/57b89a04d9bb224b987fab276bac25e4ca792457002bbb99756e976d2a81a558/current	file	600	65	1797866322.8001888		
++target/state/user/default/sys/mk/cache/shared-artifacts/5abd614de8cde01fe76452e9a56ea9cefc2cbfb23bbed5e0b37e738a2ec4ffc4	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/5abd614de8cde01fe76452e9a56ea9cefc2cbfb23bbed5e0b37e738a2ec4ffc4/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/5abd614de8cde01fe76452e9a56ea9cefc2cbfb23bbed5e0b37e738a2ec4ffc4/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/5abd614de8cde01fe76452e9a56ea9cefc2cbfb23bbed5e0b37e738a2ec4ffc4/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/5abd614de8cde01fe76452e9a56ea9cefc2cbfb23bbed5e0b37e738a2ec4ffc4/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/5abd614de8cde01fe76452e9a56ea9cefc2cbfb23bbed5e0b37e738a2ec4ffc4/candidates/72800702fd5c2117bf5da1dd77c48399c3d615b90a682e4a46be17033cee22d0	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/5abd614de8cde01fe76452e9a56ea9cefc2cbfb23bbed5e0b37e738a2ec4ffc4/candidates/72800702fd5c2117bf5da1dd77c48399c3d615b90a682e4a46be17033cee22d0/manifest.json	file	600	369	1797866315.9712498		
++target/state/user/default/sys/mk/cache/shared-artifacts/5abd614de8cde01fe76452e9a56ea9cefc2cbfb23bbed5e0b37e738a2ec4ffc4/candidates/72800702fd5c2117bf5da1dd77c48399c3d615b90a682e4a46be17033cee22d0/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/5abd614de8cde01fe76452e9a56ea9cefc2cbfb23bbed5e0b37e738a2ec4ffc4/candidates/72800702fd5c2117bf5da1dd77c48399c3d615b90a682e4a46be17033cee22d0/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	6	1797866315.9712498		
++target/state/user/default/sys/mk/cache/shared-artifacts/5abd614de8cde01fe76452e9a56ea9cefc2cbfb23bbed5e0b37e738a2ec4ffc4/current	file	600	65	1797866315.975524		
++target/state/user/default/sys/mk/cache/shared-artifacts/82c72f511d623d77aa39ad3a98121cdb2d509726937a2c1a2edc02a5e3065dc1	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/82c72f511d623d77aa39ad3a98121cdb2d509726937a2c1a2edc02a5e3065dc1/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/82c72f511d623d77aa39ad3a98121cdb2d509726937a2c1a2edc02a5e3065dc1/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/82c72f511d623d77aa39ad3a98121cdb2d509726937a2c1a2edc02a5e3065dc1/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/82c72f511d623d77aa39ad3a98121cdb2d509726937a2c1a2edc02a5e3065dc1/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/82c72f511d623d77aa39ad3a98121cdb2d509726937a2c1a2edc02a5e3065dc1/candidates/1a148ce1a3443a69d2b9d513999aa4caf53a7ad4e514d1b90a5ed9f1dc0a57cf	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/82c72f511d623d77aa39ad3a98121cdb2d509726937a2c1a2edc02a5e3065dc1/candidates/1a148ce1a3443a69d2b9d513999aa4caf53a7ad4e514d1b90a5ed9f1dc0a57cf/manifest.json	file	600	394	1797866338.3490844		
++target/state/user/default/sys/mk/cache/shared-artifacts/82c72f511d623d77aa39ad3a98121cdb2d509726937a2c1a2edc02a5e3065dc1/candidates/1a148ce1a3443a69d2b9d513999aa4caf53a7ad4e514d1b90a5ed9f1dc0a57cf/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/82c72f511d623d77aa39ad3a98121cdb2d509726937a2c1a2edc02a5e3065dc1/candidates/1a148ce1a3443a69d2b9d513999aa4caf53a7ad4e514d1b90a5ed9f1dc0a57cf/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	15	1797866338.3490844		
++target/state/user/default/sys/mk/cache/shared-artifacts/82c72f511d623d77aa39ad3a98121cdb2d509726937a2c1a2edc02a5e3065dc1/current	file	600	65	1797866338.3535135		
++target/state/user/default/sys/mk/cache/shared-artifacts/96108aa4277ad69a1aaec10f14ca35febdbfe2b789c8c2526a1ee16f7d9e7d5b	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/96108aa4277ad69a1aaec10f14ca35febdbfe2b789c8c2526a1ee16f7d9e7d5b/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/96108aa4277ad69a1aaec10f14ca35febdbfe2b789c8c2526a1ee16f7d9e7d5b/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/96108aa4277ad69a1aaec10f14ca35febdbfe2b789c8c2526a1ee16f7d9e7d5b/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/96108aa4277ad69a1aaec10f14ca35febdbfe2b789c8c2526a1ee16f7d9e7d5b/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/96108aa4277ad69a1aaec10f14ca35febdbfe2b789c8c2526a1ee16f7d9e7d5b/candidates/3b808073064efcd26d809470b396e6fe22f13b7cf6082897b218ce57d67420f0	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/96108aa4277ad69a1aaec10f14ca35febdbfe2b789c8c2526a1ee16f7d9e7d5b/candidates/3b808073064efcd26d809470b396e6fe22f13b7cf6082897b218ce57d67420f0/manifest.json	file	600	369	1797866316.05152		
++target/state/user/default/sys/mk/cache/shared-artifacts/96108aa4277ad69a1aaec10f14ca35febdbfe2b789c8c2526a1ee16f7d9e7d5b/candidates/3b808073064efcd26d809470b396e6fe22f13b7cf6082897b218ce57d67420f0/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/96108aa4277ad69a1aaec10f14ca35febdbfe2b789c8c2526a1ee16f7d9e7d5b/candidates/3b808073064efcd26d809470b396e6fe22f13b7cf6082897b218ce57d67420f0/payload/8082d8aa69408b1abb0b136be13cabe21dc23e2e01e5ffbbb33666d57f1176e0	file	600	6	1797866316.051503		
++target/state/user/default/sys/mk/cache/shared-artifacts/96108aa4277ad69a1aaec10f14ca35febdbfe2b789c8c2526a1ee16f7d9e7d5b/current	file	600	65	1797866316.0565197		
++target/state/user/default/sys/mk/cache/shared-artifacts/9c1921e129be0e88f1b51102bb2404da25fa312d90d591dfa58c827209a965b1	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c1921e129be0e88f1b51102bb2404da25fa312d90d591dfa58c827209a965b1/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c1921e129be0e88f1b51102bb2404da25fa312d90d591dfa58c827209a965b1/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c1921e129be0e88f1b51102bb2404da25fa312d90d591dfa58c827209a965b1/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c1921e129be0e88f1b51102bb2404da25fa312d90d591dfa58c827209a965b1/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c1921e129be0e88f1b51102bb2404da25fa312d90d591dfa58c827209a965b1/candidates/996f09d8aa3841c25a90f2956763a9d377cf1fcf3880f305b49c4847b38be4d8	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c1921e129be0e88f1b51102bb2404da25fa312d90d591dfa58c827209a965b1/candidates/996f09d8aa3841c25a90f2956763a9d377cf1fcf3880f305b49c4847b38be4d8/manifest.json	file	600	394	1797866337.5035763		
++target/state/user/default/sys/mk/cache/shared-artifacts/9c1921e129be0e88f1b51102bb2404da25fa312d90d591dfa58c827209a965b1/candidates/996f09d8aa3841c25a90f2956763a9d377cf1fcf3880f305b49c4847b38be4d8/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c1921e129be0e88f1b51102bb2404da25fa312d90d591dfa58c827209a965b1/candidates/996f09d8aa3841c25a90f2956763a9d377cf1fcf3880f305b49c4847b38be4d8/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	12	1797866337.5035763		
++target/state/user/default/sys/mk/cache/shared-artifacts/9c1921e129be0e88f1b51102bb2404da25fa312d90d591dfa58c827209a965b1/current	file	600	65	1797866337.5085497		
++target/state/user/default/sys/mk/cache/shared-artifacts/9c5860922edd3edc5ed94abf1447fda45f889433b4ccc99be83ace9c4f5b16de	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c5860922edd3edc5ed94abf1447fda45f889433b4ccc99be83ace9c4f5b16de/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c5860922edd3edc5ed94abf1447fda45f889433b4ccc99be83ace9c4f5b16de/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c5860922edd3edc5ed94abf1447fda45f889433b4ccc99be83ace9c4f5b16de/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c5860922edd3edc5ed94abf1447fda45f889433b4ccc99be83ace9c4f5b16de/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c5860922edd3edc5ed94abf1447fda45f889433b4ccc99be83ace9c4f5b16de/candidates/f4f761dab06995dd6faf68b101a5cf43df8910c8682b4db43f8adce862b7ae86	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c5860922edd3edc5ed94abf1447fda45f889433b4ccc99be83ace9c4f5b16de/candidates/f4f761dab06995dd6faf68b101a5cf43df8910c8682b4db43f8adce862b7ae86/manifest.json	file	600	366	1797866316.7727075		
++target/state/user/default/sys/mk/cache/shared-artifacts/9c5860922edd3edc5ed94abf1447fda45f889433b4ccc99be83ace9c4f5b16de/candidates/f4f761dab06995dd6faf68b101a5cf43df8910c8682b4db43f8adce862b7ae86/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/9c5860922edd3edc5ed94abf1447fda45f889433b4ccc99be83ace9c4f5b16de/candidates/f4f761dab06995dd6faf68b101a5cf43df8910c8682b4db43f8adce862b7ae86/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	4	1797866316.7727075		
++target/state/user/default/sys/mk/cache/shared-artifacts/9c5860922edd3edc5ed94abf1447fda45f889433b4ccc99be83ace9c4f5b16de/current	file	600	65	1797866316.777484		
++target/state/user/default/sys/mk/cache/shared-artifacts/b4317f9e40773b9914f203867ae2563b4065d5c28eb5318d28f758d85443369d	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/b4317f9e40773b9914f203867ae2563b4065d5c28eb5318d28f758d85443369d/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/b4317f9e40773b9914f203867ae2563b4065d5c28eb5318d28f758d85443369d/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/b4317f9e40773b9914f203867ae2563b4065d5c28eb5318d28f758d85443369d/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/b4317f9e40773b9914f203867ae2563b4065d5c28eb5318d28f758d85443369d/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/b4317f9e40773b9914f203867ae2563b4065d5c28eb5318d28f758d85443369d/candidates/9650556f70bc26cbc240b05f0849c44d2f27250dab6603cb3c3bbf466ed214a3	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/b4317f9e40773b9914f203867ae2563b4065d5c28eb5318d28f758d85443369d/candidates/9650556f70bc26cbc240b05f0849c44d2f27250dab6603cb3c3bbf466ed214a3/manifest.json	file	600	369	1797866314.1035964		
++target/state/user/default/sys/mk/cache/shared-artifacts/b4317f9e40773b9914f203867ae2563b4065d5c28eb5318d28f758d85443369d/candidates/9650556f70bc26cbc240b05f0849c44d2f27250dab6603cb3c3bbf466ed214a3/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/b4317f9e40773b9914f203867ae2563b4065d5c28eb5318d28f758d85443369d/candidates/9650556f70bc26cbc240b05f0849c44d2f27250dab6603cb3c3bbf466ed214a3/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	5	1797866314.1034791		
++target/state/user/default/sys/mk/cache/shared-artifacts/b4317f9e40773b9914f203867ae2563b4065d5c28eb5318d28f758d85443369d/current	file	600	65	1797866315.5145423		
++target/state/user/default/sys/mk/cache/shared-artifacts/c27d9ee468fb463021c3b6a54b9ee00417b6be5f56c8e05a9fa22ae6546fb417	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c27d9ee468fb463021c3b6a54b9ee00417b6be5f56c8e05a9fa22ae6546fb417/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c638a3a17fafb1dd1a0f03befdd0aa67b8b604cc0abc2d3248ad2e720b92f326	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c638a3a17fafb1dd1a0f03befdd0aa67b8b604cc0abc2d3248ad2e720b92f326/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c638a3a17fafb1dd1a0f03befdd0aa67b8b604cc0abc2d3248ad2e720b92f326/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c638a3a17fafb1dd1a0f03befdd0aa67b8b604cc0abc2d3248ad2e720b92f326/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c638a3a17fafb1dd1a0f03befdd0aa67b8b604cc0abc2d3248ad2e720b92f326/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c638a3a17fafb1dd1a0f03befdd0aa67b8b604cc0abc2d3248ad2e720b92f326/candidates/3f74e64524f1bc06606e0876085f3908de819f05ee7b3368257e4406535456be	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c638a3a17fafb1dd1a0f03befdd0aa67b8b604cc0abc2d3248ad2e720b92f326/candidates/3f74e64524f1bc06606e0876085f3908de819f05ee7b3368257e4406535456be/manifest.json	file	600	502	1797866316.6924882		
++target/state/user/default/sys/mk/cache/shared-artifacts/c638a3a17fafb1dd1a0f03befdd0aa67b8b604cc0abc2d3248ad2e720b92f326/candidates/3f74e64524f1bc06606e0876085f3908de819f05ee7b3368257e4406535456be/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c638a3a17fafb1dd1a0f03befdd0aa67b8b604cc0abc2d3248ad2e720b92f326/candidates/3f74e64524f1bc06606e0876085f3908de819f05ee7b3368257e4406535456be/payload/dc9c5edb8b2d479e697b4b0b8ab874f32b325138598ce9e7b759eb8292110622	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c638a3a17fafb1dd1a0f03befdd0aa67b8b604cc0abc2d3248ad2e720b92f326/candidates/3f74e64524f1bc06606e0876085f3908de819f05ee7b3368257e4406535456be/payload/dc9c5edb8b2d479e697b4b0b8ab874f32b325138598ce9e7b759eb8292110622/item.txt	file	600	4	1797866316.6923456		
++target/state/user/default/sys/mk/cache/shared-artifacts/c638a3a17fafb1dd1a0f03befdd0aa67b8b604cc0abc2d3248ad2e720b92f326/current	file	600	65	1797866316.697488		
++target/state/user/default/sys/mk/cache/shared-artifacts/c7f799fd0250413313cec792bf827dd80d33e7e3306e3464f9ecd75df11ff2e2	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c7f799fd0250413313cec792bf827dd80d33e7e3306e3464f9ecd75df11ff2e2/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c7f799fd0250413313cec792bf827dd80d33e7e3306e3464f9ecd75df11ff2e2/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c7f799fd0250413313cec792bf827dd80d33e7e3306e3464f9ecd75df11ff2e2/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c7f799fd0250413313cec792bf827dd80d33e7e3306e3464f9ecd75df11ff2e2/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c7f799fd0250413313cec792bf827dd80d33e7e3306e3464f9ecd75df11ff2e2/candidates/534e7e8fe6b64c3102f642bd1591147be34cd53cc25f5efd7fe13f986d1b6070	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c7f799fd0250413313cec792bf827dd80d33e7e3306e3464f9ecd75df11ff2e2/candidates/534e7e8fe6b64c3102f642bd1591147be34cd53cc25f5efd7fe13f986d1b6070/manifest.json	file	600	376	1797866348.551418		
++target/state/user/default/sys/mk/cache/shared-artifacts/c7f799fd0250413313cec792bf827dd80d33e7e3306e3464f9ecd75df11ff2e2/candidates/534e7e8fe6b64c3102f642bd1591147be34cd53cc25f5efd7fe13f986d1b6070/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/c7f799fd0250413313cec792bf827dd80d33e7e3306e3464f9ecd75df11ff2e2/candidates/534e7e8fe6b64c3102f642bd1591147be34cd53cc25f5efd7fe13f986d1b6070/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	7	1797866348.551418		
++target/state/user/default/sys/mk/cache/shared-artifacts/c7f799fd0250413313cec792bf827dd80d33e7e3306e3464f9ecd75df11ff2e2/current	file	600	65	1797866348.5561078		
++target/state/user/default/sys/mk/cache/shared-artifacts/cc9b2a4a7bcfaeb8c44b402299108ab687663d591cd663379287e5647e2f0c5f	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cc9b2a4a7bcfaeb8c44b402299108ab687663d591cd663379287e5647e2f0c5f/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cc9b2a4a7bcfaeb8c44b402299108ab687663d591cd663379287e5647e2f0c5f/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cc9b2a4a7bcfaeb8c44b402299108ab687663d591cd663379287e5647e2f0c5f/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cc9b2a4a7bcfaeb8c44b402299108ab687663d591cd663379287e5647e2f0c5f/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cc9b2a4a7bcfaeb8c44b402299108ab687663d591cd663379287e5647e2f0c5f/candidates/cf4b305221c39863da4fa585a7b8b5167712173ed5c1bbf1ad07abd517e82c99	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cc9b2a4a7bcfaeb8c44b402299108ab687663d591cd663379287e5647e2f0c5f/candidates/cf4b305221c39863da4fa585a7b8b5167712173ed5c1bbf1ad07abd517e82c99/manifest.json	file	600	376	1797866349.4513083		
++target/state/user/default/sys/mk/cache/shared-artifacts/cc9b2a4a7bcfaeb8c44b402299108ab687663d591cd663379287e5647e2f0c5f/candidates/cf4b305221c39863da4fa585a7b8b5167712173ed5c1bbf1ad07abd517e82c99/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cc9b2a4a7bcfaeb8c44b402299108ab687663d591cd663379287e5647e2f0c5f/candidates/cf4b305221c39863da4fa585a7b8b5167712173ed5c1bbf1ad07abd517e82c99/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	7	1797866349.4513083		
++target/state/user/default/sys/mk/cache/shared-artifacts/cc9b2a4a7bcfaeb8c44b402299108ab687663d591cd663379287e5647e2f0c5f/current	file	600	65	1797866349.4560673		
++target/state/user/default/sys/mk/cache/shared-artifacts/cf3ee93e7727796aebe50d40331b4c063a7683483463ccd249ac5645cbfefc0b	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cf3ee93e7727796aebe50d40331b4c063a7683483463ccd249ac5645cbfefc0b/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cf3ee93e7727796aebe50d40331b4c063a7683483463ccd249ac5645cbfefc0b/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cf3ee93e7727796aebe50d40331b4c063a7683483463ccd249ac5645cbfefc0b/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cf3ee93e7727796aebe50d40331b4c063a7683483463ccd249ac5645cbfefc0b/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cf3ee93e7727796aebe50d40331b4c063a7683483463ccd249ac5645cbfefc0b/candidates/e5304af598fd29222399421fe7946503fb4186660f2c27e6b3503eef899170f9	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cf3ee93e7727796aebe50d40331b4c063a7683483463ccd249ac5645cbfefc0b/candidates/e5304af598fd29222399421fe7946503fb4186660f2c27e6b3503eef899170f9/manifest.json	file	600	377	1797866316.92883		
++target/state/user/default/sys/mk/cache/shared-artifacts/cf3ee93e7727796aebe50d40331b4c063a7683483463ccd249ac5645cbfefc0b/candidates/e5304af598fd29222399421fe7946503fb4186660f2c27e6b3503eef899170f9/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/cf3ee93e7727796aebe50d40331b4c063a7683483463ccd249ac5645cbfefc0b/candidates/e5304af598fd29222399421fe7946503fb4186660f2c27e6b3503eef899170f9/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	6	1797866316.92883		
++target/state/user/default/sys/mk/cache/shared-artifacts/cf3ee93e7727796aebe50d40331b4c063a7683483463ccd249ac5645cbfefc0b/current	file	600	65	1797866316.9334762		
++target/state/user/default/sys/mk/cache/shared-artifacts/daf4f100cc7444c6264145e057510127e6a051f0854cb116efc8fa42f3e6deb4	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/daf4f100cc7444c6264145e057510127e6a051f0854cb116efc8fa42f3e6deb4/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/daf4f100cc7444c6264145e057510127e6a051f0854cb116efc8fa42f3e6deb4/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/daf4f100cc7444c6264145e057510127e6a051f0854cb116efc8fa42f3e6deb4/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/daf4f100cc7444c6264145e057510127e6a051f0854cb116efc8fa42f3e6deb4/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/daf4f100cc7444c6264145e057510127e6a051f0854cb116efc8fa42f3e6deb4/candidates/12a5a3023f29a9f284ccbd2aa248e234b0a940942998b40ac05a74fc00df10ae	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/daf4f100cc7444c6264145e057510127e6a051f0854cb116efc8fa42f3e6deb4/candidates/12a5a3023f29a9f284ccbd2aa248e234b0a940942998b40ac05a74fc00df10ae/manifest.json	file	600	366	1797866316.272976		
++target/state/user/default/sys/mk/cache/shared-artifacts/daf4f100cc7444c6264145e057510127e6a051f0854cb116efc8fa42f3e6deb4/candidates/12a5a3023f29a9f284ccbd2aa248e234b0a940942998b40ac05a74fc00df10ae/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/daf4f100cc7444c6264145e057510127e6a051f0854cb116efc8fa42f3e6deb4/candidates/12a5a3023f29a9f284ccbd2aa248e234b0a940942998b40ac05a74fc00df10ae/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	4	1797866316.272976		
++target/state/user/default/sys/mk/cache/shared-artifacts/daf4f100cc7444c6264145e057510127e6a051f0854cb116efc8fa42f3e6deb4/current	file	600	65	1797866316.277509		
++target/state/user/default/sys/mk/cache/shared-artifacts/f8e5a375d604aba7c6d645f55491e1368a6f780983eed3fd6637498fec34c2ed	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f8e5a375d604aba7c6d645f55491e1368a6f780983eed3fd6637498fec34c2ed/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f8e5a375d604aba7c6d645f55491e1368a6f780983eed3fd6637498fec34c2ed/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f8e5a375d604aba7c6d645f55491e1368a6f780983eed3fd6637498fec34c2ed/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f8e5a375d604aba7c6d645f55491e1368a6f780983eed3fd6637498fec34c2ed/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f8e5a375d604aba7c6d645f55491e1368a6f780983eed3fd6637498fec34c2ed/candidates/d2497e27e4518941b4182843674b724c530c63f0f340f236b3daab66d9f4c25e	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f8e5a375d604aba7c6d645f55491e1368a6f780983eed3fd6637498fec34c2ed/candidates/d2497e27e4518941b4182843674b724c530c63f0f340f236b3daab66d9f4c25e/manifest.json	file	600	377	1797866317.182823		
++target/state/user/default/sys/mk/cache/shared-artifacts/f8e5a375d604aba7c6d645f55491e1368a6f780983eed3fd6637498fec34c2ed/candidates/d2497e27e4518941b4182843674b724c530c63f0f340f236b3daab66d9f4c25e/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f8e5a375d604aba7c6d645f55491e1368a6f780983eed3fd6637498fec34c2ed/candidates/d2497e27e4518941b4182843674b724c530c63f0f340f236b3daab66d9f4c25e/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	6	1797866317.182823		
++target/state/user/default/sys/mk/cache/shared-artifacts/f8e5a375d604aba7c6d645f55491e1368a6f780983eed3fd6637498fec34c2ed/current	file	600	65	1797866317.1874638		
++target/state/user/default/sys/mk/cache/shared-artifacts/f9fdc410168e01038fb742d203d84689ff9623bc3304d9bff8ca3d2b9a577586	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f9fdc410168e01038fb742d203d84689ff9623bc3304d9bff8ca3d2b9a577586/.attempt-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f9fdc410168e01038fb742d203d84689ff9623bc3304d9bff8ca3d2b9a577586/.maintenance-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f9fdc410168e01038fb742d203d84689ff9623bc3304d9bff8ca3d2b9a577586/.publication-leases	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f9fdc410168e01038fb742d203d84689ff9623bc3304d9bff8ca3d2b9a577586/candidates	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f9fdc410168e01038fb742d203d84689ff9623bc3304d9bff8ca3d2b9a577586/candidates/558b3c7665bbf712da7b6d0556dd872cd97d103406cab813a3373b29571ecb2c	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f9fdc410168e01038fb742d203d84689ff9623bc3304d9bff8ca3d2b9a577586/candidates/558b3c7665bbf712da7b6d0556dd872cd97d103406cab813a3373b29571ecb2c/manifest.json	file	600	394	1797866338.714498		
++target/state/user/default/sys/mk/cache/shared-artifacts/f9fdc410168e01038fb742d203d84689ff9623bc3304d9bff8ca3d2b9a577586/candidates/558b3c7665bbf712da7b6d0556dd872cd97d103406cab813a3373b29571ecb2c/payload	directory	700				
++target/state/user/default/sys/mk/cache/shared-artifacts/f9fdc410168e01038fb742d203d84689ff9623bc3304d9bff8ca3d2b9a577586/candidates/558b3c7665bbf712da7b6d0556dd872cd97d103406cab813a3373b29571ecb2c/payload/c7c5c1d70c5dec4416ab6158afd0b223ef40c29b1dc1f97ed9428b94d4cadb1c	file	600	14	1797866338.71442		
++target/state/user/default/sys/mk/cache/shared-artifacts/f9fdc410168e01038fb742d203d84689ff9623bc3304d9bff8ca3d2b9a577586/current	file	600	65	1797866338.719498		
+ tmp	directory	700				
